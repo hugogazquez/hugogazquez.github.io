@@ -1,0 +1,80 @@
+.primero{
+font-style: italic;
+text-align: right;
+}
+.segundo{
+text-transform: uppercase;
+text-decoration: line-through;
+}
+.tercero{
+font-family: Arial, sans-serif;
+font-size: 120%;
+}
+.cuarto{
+font-weight: bold;
+text-shadow: 2px 2px 4px green;
+}
+div{
+height: 200px;
+width: 400px;
+padding: 5px;
+display: flex;
+font-size: 20px;
+border-radius: 16px;
+}
+a{
+color: white;
+width: 100px;
+height: 50px;
+
+
+}
+
+#id2{
+background-color: rgb(10, 228, 228);
+display: flex;
+}
+p{
+background-size: cover;
+}
+.a1{
+    background-color: rgb(224, 7, 7);
+    
+}
+.a12{
+    background-color: rgb(104, 196, 61);
+}
+.a13{
+    background-color: rgb(29, 4, 253);
+}
+#id1{
+background-color:rgb(154, 223, 45);
+display: flex;
+
+}
+
+.a21{
+    background-color: rgb(224, 7, 7);
+}
+.a22{
+    background-color: rgb(104, 196, 61);
+}
+.a23{
+    background-color: rgb(29, 4, 253);
+}
+#id3{
+background-color: rgb(194, 84, 194);
+display: flex;
+
+
+}
+.a31{
+    
+
+}
+.a32{
+    
+}
+.a33{
+    
+}
