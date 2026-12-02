@@ -37,6 +37,7 @@ list-style: none;
   gap: 20px;
   background-size: cover;
 }
+
 li{
     list-style: none;
     display: flex;
@@ -112,4 +113,9 @@ text-align: left;
 
 div{
     display: flex;
+}
+
+.horizontal:hover{
+    font-weight: bold;
+    color: green;
 }
