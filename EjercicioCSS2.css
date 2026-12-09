@@ -1,0 +1,29 @@
+#id1, #id2, #id3{
+background-image: url(img/crossover.jpg);
+background-size: 50px 50px;
+
+}
+
+
+
+#id1{
+background-repeat: no-repeat;
+background-position: center;
+border: 200px 200px red;
+
+}
+#id2{
+background-repeat: repeat-x;
+background-position: bottom;
+border: 200px 200px blue;
+
+
+
+}
+#id3{
+background-repeat: repeat-y;
+background-position: right;
+border: 200px 200px green;
+
+    
+}
