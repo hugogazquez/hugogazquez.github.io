@@ -1,5 +1,7 @@
 #id1, #id2, #id3{
     background-image: url('img/crossover.jpg');
+    width: 200px;
+    height: 200px;
 }
 
 #id1{
