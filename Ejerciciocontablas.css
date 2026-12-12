@@ -1,26 +1,44 @@
+body{
+  text-aling: center;
+}
+
 #t1{
     width: 50%;
     text-align: center;
 }
 
-#div1{
-    width: 50%;
-    text-align: center;
-
-
-
+div{
+  padding: 2px;
+  text-align: center;
+  border: 1px solid white);
+  width: 65%;
+  display: flex;
 }
 
-div{
+#div0{
+  width: 50%;
+  text-align: center;
+}
+
+#div1{
+  border: 1px solid green; 
+  text-align: center;
+}
+
+#div2{
   padding: 10px;
   text-align: center;
-  border: 1px solid black;
-  width: 50%;
+  width: 7%;
+  display: flex;
+  border: 1px solid blue; 
 }
 
 th, td {
   padding: 10px;
   text-align: center;
-  border: 1px solid black;
+  border: 1px solid ;
   width: 50%;
+}
+#div0 #div1 #div2{
+   border: 1px solid blue; 
 }
