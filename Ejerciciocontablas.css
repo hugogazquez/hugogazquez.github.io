@@ -3,9 +3,19 @@
     text-align: center;
 }
 
-div{
+#div1{
     width: 50%;
     text-align: center;
+
+
+
+}
+
+div{
+  padding: 10px;
+  text-align: center;
+  border: 1px solid black;
+  width: 50%;
 }
 
 th, td {
@@ -14,5 +24,3 @@ th, td {
   border: 1px solid black;
   width: 50%;
 }
-
-
